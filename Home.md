@@ -2,16 +2,16 @@ This wiki contains some basic informations / resources about the airplay / raop 
 
 # Informations
 
-**Unofficial AirPlay Protocol Specification (old raop v1)**    
+**Unofficial AirPlay Protocol Specification (old raop/airtunes v1)**    
 https://nto.github.io/AirPlay.html
 
-**Airtunes2 Protocol Specification (raop v2)**   
+**Airtunes2 Protocol Specification (raop/airtunes v2)**   
 https://git.zx2c4.com/Airtunes2/about/#common-request-headers
 
 **Airplay in general**    
 https://openairplay.github.io/airplay-spec/introduction.html
 
-**Airplay 2 (introduced)**    
+**Airplay 2 (not airtunes 2)**    
 https://emanuelecozzi.net/docs/airplay2/
 
 **TVOS 10.2 Pairing & Authenticating**    
